@@ -1,0 +1,135 @@
+/* #contact {
+    background-color: #fbeaff;
+    padding: 50px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .contact-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    margin: auto;
+  }
+  
+  .contact-container h3 {
+    text-align: center;
+    color: #aa60c8;
+  }
+  
+  .contact-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+    justify-content: space-between;
+  }
+  
+  .contact-form, .contact-info {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  .contact-form form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .contact-form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+  
+  .contact-form button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #aa60c8;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .contact-form button:hover {
+    background-color: #cf0f47;
+  }
+  
+  .contact-info h4 {
+    margin-bottom: 10px;
+    color: #aa60c8;
+  }
+  
+  .contact-info table {
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+  .contact-info th {
+    text-align: left;
+    padding-right: 10px;
+  }
+  
+  .contact-info a {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    color: purple;
+    text-decoration: none;
+  }
+   */
+
+   #contact {
+    background-color:  #ff9a9e;
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .contact-wrapper {
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 800px;
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  
+  .contact-form, .contact-info {
+    flex: 1 1 350px;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .contact-form button {
+    background-color: #a259d1;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 30px;
+    width: 100%;
+    cursor: pointer;
+  }
+  

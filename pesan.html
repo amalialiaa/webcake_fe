@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cakelicious - Amalia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-cake-candles"></i> Cakelicious</a>
+            </div>
+           
+            <div class="nav-links">
+                <a href="indexcake.html">Beranda</a>
+                <a href="menu.html#menu">Menu</a>
+                <a href="#pesan">Pesan</a>
+                <a href="indexcake.html#about">Tentang</a>
+                <a href="profil.html">Profil</a>
+                <a href="contact.html#contact">Kontak</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="form-section">
+        <h2>Form Pemesanan</h2>
+        <form action="#pesan" method="post">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap :</label>
+                <input type="text" id="nama" name="nama" required>
+            </div>
+
+            <div class="form-group">
+                <label for="wa">Nomor WhatsApp :</label>
+                <input type="tel" id="wa" name="wa" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cupcake">Pilih Cake :</label>
+                    <select id="cupcake" name="cake">
+                    <option value="redvelvet">Red Velvet Cake</option>
+                    <option value="blackforest">Black Forest Cake</option>
+                    <option value="chiffom">Chiffon Cake</option>
+                    <option value="tiramisu">Tiramisu Cake</option>
+                    <option value="cheesecake">Cheesecake</option>
+                    <option value="opera">Opera Cake</option>
+               </select>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" name="dekorasi" value="yes">
+                    Tambahkan hiasan ulang tahun (+Rp10.000)
+              </label>
+              <label>
+                    <input type="checkbox" name="ucapan" value="ya">
+                    Sertakan kartu ucapan manis (+Rp5.000)
+              </label>
+              <label>
+                    <input type="checkbox" name="gula-rendah" value="ya">
+                     Saya ingin kue dengan kadar gula rendah (less sugar)
+              </label>
+               <label>
+                    <input type="checkbox" name="tulisan-kue" value="ya">
+                    Saya ingin menambahkan tulisan di atas kue
+              </label>
+            </div>
+         
+            <div class="form-group">
+                <p><strong>Sudah yakin ingin memesan ini?</strong></p>
+            <label>
+                <input type="radio" name="konfirmasi" value="ya" required>
+                Ya, saya yakin
+            </label>
+            <label>
+                <input type="radio" name="konfirmasi" value="tidak">
+                Tidak, saya ingin periksa lagi
+            </label>
+            </div>
+    
+          <input type="submit" value="Kirim Pesanan" class="btn">
+          <input type="reset" value="Batal" class="btn">
+        </form>
+      </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p class="footer-text">Toko kue homemade berkualitas tinggi dengan bahan-bahan pilihan dan dibuat dengan penuh cinta</p>
+        <p>&copy; 2025 Cakelicious-Amalia. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

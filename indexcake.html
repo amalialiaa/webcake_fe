@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cakelicious - Amalia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-cake-candles"></i> Cakelicious</a>
+            </div>
+           
+            <div class="nav-links">
+                <a href="#hero">Beranda</a>
+                <a href="menu.html#menu">Menu</a>
+                <a href="pesan.html">Pesan</a>
+                <a href="#menu">Tentang</a>
+                <a href="profil.html">Profil</a>
+                <a href="contact.html#contact">Kontak</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Cakelicious</h1>
+            <p class="hero-subtitle">Selamat Datang di Toko kami ! <br> Nikmati kelezatan kue homemade berkualitas tinggi</p>
+            <a href="#menu" class="cta-button">Lihat Menu</a>
+            <a href="iframe.html#iframe" class="cta-button">Frame</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="section-title">
+            <h2>Menu Pilihan</h2>
+        </div>
+        <div class="produk-container">
+            <div class="produk-card">
+              <img src="img/redvelvet.jpeg" alt="redvelvet">
+              <h4>Red Velvet Cake</h4>
+              <p>Kue merah lembut dengan cream cheese frosting</p> 
+              <p><strong>Rp140.000</strong></p>
+              <a href="pesan.html" class="buy-button">Pesan Sekarang</a>
+            </div>
+            <div class="produk-card">
+              <img src="img/blf.jpeg" alt="blackforest">
+              <h4>Black Forest Cake</h4>
+              <p>Kue coklat dengan lapisan krim dan ceri</p>
+              <p><strong>Rp130.000</strong></p>
+              <a href="pesan.html" class="buy-button">Pesan Sekarang</a>
+            </div>
+            <div class="produk-card">
+                <img src="img/opera.jpg" alt="opera">
+                <h4>Opera Cake</h4>
+                <p>Kue berlapis dengan rasa kopi, coklat, dan krim butter</p>
+                <p><strong>Rp155.000</strong></p>
+                <a href="pesan.html" class="buy-button">Pesan Sekarang</a>
+            </div>
+            
+            <div class="produk-card">
+              <img src="img/chif2.jpg" alt="chiffom">
+              <h4>Chiffon Cake</h4>
+              <p>Kue lembut dan ringan dengan tekstur airy</p>
+              <p><strong>Rp110.000</strong></p>
+              <a href="pesan.html" class="buy-button">Pesan Sekarang</a>
+            </div>
+            <div class="produk-card">
+                <img src="img/tiramisu.jpeg" alt="tiramisu">
+                <h4>Tiramisu Cake</h4>
+                <p>Kue espresso dengan mascarpone dan taburan kakao</p> 
+                <p><strong>Rp150.000</strong></p>
+                <a href="pesan.html" class="buy-button">Pesan Sekarang</a>
+            </div>
+            <div class="produk-card">
+                <img src="img/cheesecake.jpeg" alt="cheesecake">
+                <h4>Cheesecake</h4>
+                <p>Kue keju yang lembut dan creamy dengan rasa manis yang pas</p>
+                <p><strong>Rp120.000</strong></p>
+                <a href="pesan.html" class="buy-button">Pesan Sekarang</a>
+            </div>
+           
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="about-container">
+            <div>
+                <img class="about-image" src="https://images.unsplash.com/photo-1582659042116-63f96b514135?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="About Us">
+            </div>
+            <div class="about-content">
+                <h2>Tentang Kami</h2>
+                <p>Cakelicious adalah toko kue homemade, dengan visi untuk menyajikan kue berkualitas tinggi dengan bahan-bahan pilihan. Kami berkomitmen untuk membuat setiap kue dengan penuh cinta dan perhatian.</p>
+                <p>Setiap kue kami dibuat fresh setiap hari dan dapat dipesan sesuai kebutuhan Anda. Kami juga menerima pesanan khusus untuk acara-acara spesial seperti pernikahan, ulang tahun, dan acara lainnya.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-title">
+            <h2>Hubungi Kami</h2>
+        </div>
+        <div class="contact-container">
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nama :</label>
+                    <input class="name" type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan :</label>
+                    <textarea id="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p class="footer-text">Toko kue homemade berkualitas tinggi dengan bahan-bahan pilihan dan dibuat dengan penuh cinta</p>
+        <p>&copy; 2025 Cakelicious-Amalia. All rights reserved.</p>
+    </footer>
+</body>
+</html>
